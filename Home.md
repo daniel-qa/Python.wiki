@@ -11,3 +11,10 @@
 ```
 pip install chinese-converter
 ```
+* Usage
+```
+import chinese_converter
+
+chinese_converter.to_traditional("simplified chinese text...")
+chinese_converter.to_simplified("traditional chinese text...")
+```
