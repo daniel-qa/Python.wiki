@@ -12,7 +12,9 @@ pip install openpyxl
 ```
 在寫程式以前，我們先了解Excel文件在openpyxl的名詞代號
 
-一個Excel文件就是workbook
-Excel文件中的分頁表就是worksheet
-分頁表中的資料儲存格，每一格稱為cell（row, col），其中row是列，col是行
+一個Excel文件就是 『workbook』
+
+Excel文件中的分頁表就是 『worksheet』
+
+分頁表中的資料儲存格，每一格稱為『cell（row, col），其中row是列，col是行』
 ```
