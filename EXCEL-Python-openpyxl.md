@@ -18,3 +18,4 @@ Excel文件中的分頁表就是 『worksheet』
 
 分頁表中的資料儲存格，每一格稱為『cell（row, col）』，其中row是列，col是行
 ```
+* 使用範例
