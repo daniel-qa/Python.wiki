@@ -19,3 +19,7 @@ Excel文件中的分頁表就是 『worksheet』
 分頁表中的資料儲存格，每一格稱為『cell（row, col）』，其中row是列，col是行
 ```
 * 使用範例
+
+我們示範第一個Python透過openpyxl Library來操作Excel文件的例子
+
+請先從連結中，下載要處理的範例Excel檔案
