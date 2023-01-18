@@ -24,7 +24,7 @@ Excel文件中的分頁表就是 『worksheet』
 
 請先從連結中，下載要處理的範例Excel檔案
 
-[下載連結](https://drive.google.com/file/d/1uyIpuxSA3EPhWZmnyYlCIQWhN6iwz3Qw/view?usp=sharing)
+[下載連結](https://github.com/asweigart/inventwithpythondotcom/blob/master/static/produceSales.xlsx)
 
 ## 範例
 ```
