@@ -33,7 +33,7 @@ from openpyxl.styles import Font
 import os
 
 # os.chdir 是 python 切換到電腦指定路徑的方法
-os.chdir(r"/Users/chaoyen/Downloads")
+os.chdir(r"D:\\")
 # 請填寫自己電腦裡Excel檔案的絕對路徑
 wb = openpyxl.load_workbook('produceSales.xlsx')
 # 請填寫要處理的Excel檔案名稱
