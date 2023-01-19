@@ -2,6 +2,8 @@
 
 ## [辦公室應用](https://github.com/daniel-qa/Python/wiki/%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%87%89%E7%94%A8) 
 
+## [基礎應用]()
+
 ## [檔案處理](https://github.com/daniel-qa/Python/wiki/%E6%AA%94%E6%A1%88%E8%99%95%E7%90%86)
 
 ## Application & Tools
