@@ -39,3 +39,22 @@ sheet['A1'] = 'Hello Python, Hello Excel.'
 # 儲存檔案
 workbook.save('test.xlsx')
 ```
+
+### 讀取剛剛建立的Excel，並修改儲存格A1內容
+
+其實跟上述做法雷同，將使用openpyxl 內 load_workbook 方法，讀取 Excel 檔案
+```
+import openpyxl
+
+# 使用 load_workbook 讀取 test.xlsx
+workbook = openpyxl.load_workbook('test.xlsx')
+
+# 取得第一個工作表
+sheet = workbook.worksheets[0]
+
+# 設定 sheet 工作表 A2 儲存格內容為 "Test Excel"
+sheet['A2'] = 'Test Excel.'
+
+# 儲存檔案
+workbook.save('test.xlsx')
+```
