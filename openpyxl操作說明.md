@@ -43,6 +43,8 @@ workbook.save('test.xlsx')
 ### 讀取剛剛建立的Excel，並修改儲存格A1內容
 
 其實跟上述做法雷同，將使用openpyxl 內 load_workbook 方法，讀取 Excel 檔案
+
+[modify_excel.py](https://github.com/daniel-qa/Python/blob/master/Office%20Application/Excel/modify_excel.py)
 ```
 import openpyxl
 
