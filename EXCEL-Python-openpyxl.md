@@ -1,7 +1,5 @@
 # Python-openpyxl
 
-## [操作說明](https://github.com/daniel-qa/Python/wiki/openpyxl%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
-
 https://hackmd.io/@howkii-studio/python_autoporcessing_xl
 
 * Install openpyxl
