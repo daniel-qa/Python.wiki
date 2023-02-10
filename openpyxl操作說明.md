@@ -22,7 +22,7 @@ workbook.save('test.xlsx')
 
 * 完整代碼
 
-new_excel.py
+[new_excel.py](https://github.com/daniel-qa/Python/tree/master/Office%20Application/Excel)
 
 ```
 import openpyxl
