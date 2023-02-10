@@ -1,9 +1,8 @@
 ## Excel 指令
 
 ### SUM
+加總欄位，並填入總和
 ```
-(一) 本次需求程式碼
-
 import openpyxl
 import os
 
