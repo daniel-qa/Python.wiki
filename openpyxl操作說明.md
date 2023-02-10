@@ -67,7 +67,7 @@ max_row:可取出row總數
 
 max_column:可取出column總數
 
-[show_cell.py](https://github.com/daniel-qa/Python/tree/master/Office%20Application/Excel)
+[show_cell.py](https://github.com/daniel-qa/Python/blob/master/Office%20Application/Excel/show_cell.py)
 
 ```
 import openpyxl
