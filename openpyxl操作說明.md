@@ -67,6 +67,8 @@ max_row:可取出row總數
 
 max_column:可取出column總數
 
+[show_cell.py](https://github.com/daniel-qa/Python/tree/master/Office%20Application/Excel)
+
 ```
 import openpyxl
 
@@ -85,3 +87,4 @@ for i in range(1, sheet.max_row+1):
     for j in range(1, sheet.max_column+1):
         print(sheet.cell(row = i, column = j).value)
 ```
+
