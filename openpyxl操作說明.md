@@ -1,1 +1,21 @@
 ## openpyxl操作說明
+
+
+### 新建一份Excel，並新增資料內容
+
+* 使用openpyxl 內 Workbook 方法建立一個新的工作簿
+```
+sheet = workbook.worksheets[0]
+```
+* 取得第一個工作表
+```
+sheet = workbook.worksheets[0]
+```
+* 設定 sheet 工作表 A1 儲存格內容為 "Hello Python, Hello Excel."
+```
+sheet['A1'] = 'Hello Python, Hello Excel.'
+```
+* 儲存檔案
+```
+workbook.save('test.xlsx')
+```
