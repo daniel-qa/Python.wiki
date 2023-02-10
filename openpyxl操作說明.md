@@ -64,6 +64,7 @@ workbook.save('test.xlsx')
 ### 顯示出剛修正後的「test.xlsx」內容的row及column總數，並把內容顯示出來
 
 max_row:可取出row總數
+
 max_column:可取出column總數
 
 ```
