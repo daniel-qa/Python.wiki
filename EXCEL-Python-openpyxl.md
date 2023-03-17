@@ -1,7 +1,7 @@
 
 ### 讀取 Excel 檔，並篩選欄位，另存新檔
 
-* 讀取
+* 讀取 / 另存新檔
 ```
 import openpyxl
 from openpyxl.styles import Font 
@@ -33,7 +33,6 @@ print("Done!")
 ```
 * 篩選
 
-* 另存新檔
 
 * [欄列操作](https://github.com/daniel-qa/Python/wiki/%E6%AC%84%E5%88%97%E6%93%8D%E4%BD%9C)
 
