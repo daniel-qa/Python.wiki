@@ -1,7 +1,13 @@
 
-* 讀取 Excel 檔，並篩選欄位，另存新檔
+### 讀取 Excel 檔，並篩選欄位，另存新檔
 
-## [欄列操作](https://github.com/daniel-qa/Python/wiki/%E6%AC%84%E5%88%97%E6%93%8D%E4%BD%9C)
+* 讀取
+
+* 篩選
+
+* 另存新檔
+
+* [欄列操作](https://github.com/daniel-qa/Python/wiki/%E6%AC%84%E5%88%97%E6%93%8D%E4%BD%9C)
 
 ## Excel 指令
 ### SUM
