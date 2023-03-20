@@ -1,4 +1,10 @@
 ## Python openpyxl 指令
+### 删除行，列
+```
+ws.delete_cols(6, 3) # 从第六列（F列）开始，删除3列即（F:H）
+ws.delete_rows(3) # 删除第三行
+```
+
 ### SUM
 加總欄位，並填入總和
 ```
