@@ -1,1 +1,26 @@
-Python openpyxl 指令
+## Python openpyxl 指令
+### SUM
+加總欄位，並填入總和
+```
+import openpyxl
+import os
+
+dir_path = os.path.dirname(os.path.realpath(__file__))
+
+filename = "九月份工時表.xlsx"
+
+# 開啟檔案        
+workbook = openpyxl.load_workbook(filename)
+
+# 指定Sheet1頁籤
+sheet = workbook["Sheet1"]
+
+# 於C10的位置填入總工時文字
+sheet["C10"]= "總工時: "
+
+# 於D10的位置填入加總後的工時
+sheet["D10"]= "=SUM(C2:AF6)"
+
+# 儲存檔案
+workbook.save(filename)
+```
