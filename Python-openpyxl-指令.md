@@ -18,8 +18,8 @@ if(True):
 ```
 ```
 sheet.delete_cols(1)  # 刪除第一欄
-ws.delete_cols(6, 3) # 从第六列（F列）开始，删除3列即（F:H）
-ws.delete_rows(3) # 删除第三行
+ws.delete_cols(6, 3) # 从第六行（F列）开始，删除3行即（F:H）
+ws.delete_rows(3) # 删除第三列
 ```
 
 ### SUM
