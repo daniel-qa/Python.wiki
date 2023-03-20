@@ -6,6 +6,17 @@ https://openpyxl.readthedocs.io/en/stable/
 
 ### 删除行，列  
 ```
+# 刪除指定欄位
+if(True):
+	sheet.delete_cols(1,6) 
+
+	sheet.delete_cols(2)
+
+	sheet.delete_cols(3)
+
+	sheet.delete_cols(4,3)
+```
+```
 sheet.delete_cols(1)  # 刪除第一欄
 ws.delete_cols(6, 3) # 从第六列（F列）开始，删除3列即（F:H）
 ws.delete_rows(3) # 删除第三行
