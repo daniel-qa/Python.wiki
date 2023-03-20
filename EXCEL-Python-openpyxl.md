@@ -36,7 +36,7 @@ print("Done!")
 
 * [欄列操作](https://github.com/daniel-qa/Python/wiki/%E6%AC%84%E5%88%97%E6%93%8D%E4%BD%9C)
 
-## Excel 指令
+## Python openpyxl 指令
 ### SUM
 加總欄位，並填入總和
 ```
