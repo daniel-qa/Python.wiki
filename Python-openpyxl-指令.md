@@ -1,9 +1,12 @@
 https://openpyxl.readthedocs.io/en/stable/
 
 ## Python openpyxl 指令
+
+* Sheet 由 0 開始計數
+
 ### 删除行，列  
-* 由 0 開始計數
 ```
+sheet.delete_cols(1)  # 刪除第一欄
 ws.delete_cols(6, 3) # 从第六列（F列）开始，删除3列即（F:H）
 ws.delete_rows(3) # 删除第三行
 ```
