@@ -1,4 +1,4 @@
-# [安裝python3](https://linux.cn/article-14878-1.html)
+### [安裝python3](https://linux.cn/article-14878-1.html)
 
 ## [辦公室應用](https://github.com/daniel-qa/Python/wiki/%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%87%89%E7%94%A8) 
 
