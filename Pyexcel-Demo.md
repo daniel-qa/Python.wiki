@@ -36,7 +36,10 @@ if(False):
 	for i in range(1, sheet.max_row+1):
 		for j in range(1, sheet.max_column+1):
 			print(sheet.cell(row = i, column = j).value)
-			
+
+# Sum
+# 於G415的位置填入加總後的費用
+sheet["G415"]= "=SUM(G2:G414)"			
 		
 		
 # 將結果另存新檔
