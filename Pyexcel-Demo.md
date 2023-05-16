@@ -38,14 +38,28 @@ if(False):
 			print(sheet.cell(row = i, column = j).value)
 
 # Sum
+
+index = sheet.max_row -1
+indexs = "G"+ str( index)
+
+#print(indexs)
+
+print(type(indexs)) 
 # 於G415的位置填入加總後的費用
-sheet["G415"]= "=SUM(G2:G414)"			
+#sheet["G415"]= "=SUM(G2:G414)"
+formula = "=SUM(G2:"+ indexs + ")"
+
+print(formula)
+#id = str(sheet.max_row)
+#sheet["G426"]= formula
+sheet[indexs]= formula		
 		
 		
 # 將結果另存新檔
 #workbook.save('網奕Habook_Azure使用費_2022年12月_Update.xlsx')
 workbook.save('Update_' + excel_file)
 print("Done!")		
+
 ```
 
 
