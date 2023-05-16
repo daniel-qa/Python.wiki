@@ -29,7 +29,6 @@ indexs = "G"+ str( index)
 formula = "=SUM(G2:"+ indexs + ")"
 
 print(formula)
-#id = str(sheet.max_row)
 #sheet["G426"]= formula
 sheet[indexs]= formula
 ```
