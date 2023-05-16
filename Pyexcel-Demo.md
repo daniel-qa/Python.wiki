@@ -41,9 +41,6 @@ if(True)
 	index = sheet.max_row -1
 	indexs = "G"+ str( index)
 	
-	#print(indexs)
-	
-	print(type(indexs)) 
 	# 於G415的位置填入加總後的費用
 	#sheet["G415"]= "=SUM(G2:G414)"
 	formula = "=SUM(G2:"+ indexs + ")"
