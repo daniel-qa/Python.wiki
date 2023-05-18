@@ -3,6 +3,11 @@
 [new_excel.py](https://github.com/daniel-qa/Python/blob/master/Office%20Application/Excel/new_excel.py)
 
 
+* 設定只顯示數值
+```
+wb = openpyxl.load_workbook('test.xlsx', data_only=True)  # 設定 data_only=True 只讀取計算後的數值
+```
+
 * 開新工作表
 
 ```
