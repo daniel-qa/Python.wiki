@@ -1,14 +1,7 @@
-### [安裝python3](https://linux.cn/article-14878-1.html)
+* [安裝python3](https://github.com/daniel-qa/Python/wiki/%E5%AE%89%E8%A3%9Dpython3)
 
-* 将 python3 链接为 python
-```
-你可以在你的 .bashrc 文件中创建一个永久别名，像这样：
-alias python='python3'
-```
-对于 Ubuntu 20.04 和更高版本，如果你安装了 python-is-python3 软件包，你有一个软件包可以自动完成所有链接创建。这也是原始错误信息所提示的。
-```
-sudo apt install python-is-python3
-```
+## [網路應用]()
+
 ## [辦公室應用](https://github.com/daniel-qa/Python/wiki/%E8%BE%A6%E5%85%AC%E5%AE%A4%E6%87%89%E7%94%A8) 
 
 ## [基礎應用](https://github.com/daniel-qa/Python/wiki/%E5%9F%BA%E7%A4%8E%E6%87%89%E7%94%A8)
