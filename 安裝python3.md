@@ -1,0 +1,1 @@
+[安裝python3](https://linux.cn/article-14878-1.html)
