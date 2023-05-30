@@ -24,13 +24,11 @@ new_sheet['B1'] = 'CORESERVICERESOURCEGROUP'
 new_sheet['B3'] = 'TEAMModelOS'
 new_sheet['B5'] = 'IESResourceGroup'
 
-# 創建一個PatternFill物件，並設定顏色為淡藍色
-fill = PatternFill(start_color=Color(rgb="CCECFF"))
-# 將PatternFill物件設定為單元格的填充樣式
-#cell = new_sheet['B1']
-#cell.fill = fill
 
-new_sheet['B1'].fill = fill
+# 設定背景顏色為紅色
+cell=new_sheet['B1']
+cell.fill = PatternFill(start_color='FF0000', end_color='FF0000', fill_type='solid')
+
 
 #cell = new_sheet['B3']
 #cell.fill = fill
