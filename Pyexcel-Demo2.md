@@ -29,10 +29,10 @@ new_sheet['B5'] = 'IESResourceGroup'
 cell=new_sheet['B1']
 cell.fill = PatternFill(start_color='FF0000', end_color='FF0000', fill_type='solid')
 
+# 設定背景顏色為淡藍色
+cell = new_sheet['B3']
+cell.fill = PatternFill(start_color='b7dee8', end_color='b7dee8', fill_type='solid')
 
-#cell = new_sheet['B3']
-#cell.fill = fill
-#
 #cell = new_sheet['B5']
 #cell.fill = fill
 
