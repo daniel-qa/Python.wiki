@@ -32,3 +32,26 @@ print(formula)
 #sheet["G426"]= formula
 sheet[indexs]= formula
 ```
+
+* 抓取不同分頁的 Cell 值在本頁 cell
+```
+# 打开Excel文件
+workbook = openpyxl.load_workbook('your_file.xlsx')
+
+# 获取原有工作表和新建工作表的对象
+sheet1 = workbook['Sheet1']
+sheet2 = workbook.create_sheet('Sheet2')
+
+# 指定原有工作表的单元格和新建工作表的位置变量
+source_cell = 'A1'
+destination_cell = 'B2'
+
+# 获取原有工作表指定单元格的值
+cell_value = sheet1[source_cell].value
+
+# 在新建工作表的指定位置单元格中写入原有工作表的值
+sheet2[destination_cell].value = cell_value
+
+# 保存修改后的Excel文件
+workbook.save('your_file.xlsx')
+```
