@@ -10,7 +10,7 @@
 
 * [Python openpyxl 指令](https://github.com/daniel-qa/Python/wiki/Python-openpyxl-%E6%8C%87%E4%BB%A4)
 
-* [圓餅圖]()
+* [圓餅圖](https://github.com/daniel-qa/Python/wiki/%E5%9C%93%E9%A4%85%E5%9C%96)
 ### 讀取 Excel 檔，並篩選欄位，另存新檔
 
 * 讀取 / 另存新檔
