@@ -19,3 +19,5 @@ fig.show()
 # 存成圖檔
 fig.write_image("pie_chart.png")
 ```
+
+> 如果不想要中間中空，您可以將hole參數設置為0，或者完全刪除hole參數。
