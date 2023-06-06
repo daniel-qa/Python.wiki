@@ -16,4 +16,6 @@ data = pd.DataFrame({'category': ['A', 'B', 'C'], 'value': [30, 40, 30]})
 fig = px.pie(data, values='value', names='category', labels='category', hover_data=['value'], hole=0.4)
 fig.update_traces(textposition='inside', texttemplate='%{percent:.1%f}')
 fig.show()
+# 存成圖檔
+fig.write_image("pie_chart.png")
 ```
