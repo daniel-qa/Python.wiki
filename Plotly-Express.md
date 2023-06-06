@@ -9,14 +9,20 @@ https://waynestalk.com/python-pie-donut-sunburst-charts/
 
 ```
 import plotly.express as px
-import pandas as pd
 
-data = pd.DataFrame({'category': ['A', 'B', 'C'], 'value': [30, 40, 30]})
+# 创建示例数据
+data = {'Category': ['A', 'B', 'C', 'D'],
+        'Value': [30, 20, 40, 10]}
 
-fig = px.pie(data, values='value', names='category', labels='category', hover_data=['value'], hole=0)
-fig.update_traces(textposition='inside', texttemplate='%{percent:.1%f}')
-fig.show()
-# 存成圖檔
+# 创建实心饼图
+fig = px.pie(data, values='Value', names='Category')
+
+# 在饼图上显示百分比
+fig.update_traces(textposition='inside', textinfo='percent+label')
+
+# 显示图表
+#fig.show()
+
 fig.write_image("pie_chart.png")
 ```
 
