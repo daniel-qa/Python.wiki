@@ -22,7 +22,7 @@ fig = px.pie(df, values='pop', names='country', title='Population')
 # 存成圖檔
 fig.write_image("pie_chart.png")
 ```
-
+EX2:
 ```
 import plotly.express as px
 
