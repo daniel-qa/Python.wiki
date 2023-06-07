@@ -8,7 +8,7 @@ Pandas 是一個 Python庫，用於數據分析和數據操作。它提供了強
 
 **Index（索引）**：索引是Pandas中用於標識和訪問Series或DataFrame中元素的標籤。它可以是整數、字符串或其他數據類型。索引通常用於行標籤或列標籤。
 
-**Panel（面板）**：Panel是一個三維的數據結構，可以看作是DataFrame對象的容器。它包含多個DataFrame對象，每個DataFrame對象都是一個二維的數據結構。
+**Panel（面板）**：Panel是一個**三維的數據結構**，**可以看作是 DataFrame對象的容器**。它包含多個DataFrame對象，每個 DataFrame對象都是一個二維的數據結構。
 
 除了這些主要的數據結構，Pandas還提供了其他一些數據結構，如 **Categorical（類別型數據結構）**和 **DatetimeIndex（日期時間索引）**等，用於處理特殊類型的數據。
 
