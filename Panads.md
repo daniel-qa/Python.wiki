@@ -28,6 +28,7 @@ df = pd.DataFrame(rows, columns=['Column1', 'Column2'])
 
 # 打印DataFrame
 print(df)
+
 ```
 > 輸出為
 ```
