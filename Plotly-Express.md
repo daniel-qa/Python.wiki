@@ -7,7 +7,7 @@ https://waynestalk.com/python-pie-donut-sunburst-charts/
 
 ### 產生圓餅圖，及百分比
 
-* [由 openpyxl 讀取資料，再使用 Plotly Express 產生圓餅圖]()
+* [由 openpyxl 讀取資料，再使用 Plotly Express 產生圓餅圖](https://github.com/daniel-qa/Python/wiki/%E7%94%B1-openpyxl-%E8%AE%80%E5%8F%96%E8%B3%87%E6%96%99%EF%BC%8C%E5%86%8D%E4%BD%BF%E7%94%A8-Plotly-Express-%E7%94%A2%E7%94%9F%E5%9C%93%E9%A4%85%E5%9C%96)
 
 
 * EX1:
