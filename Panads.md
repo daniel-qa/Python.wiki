@@ -37,6 +37,18 @@ City    London
 Name: Bob, dtype: object
 ```
 
+> 只取得特定欄位置 ( city)
+```
+# 获取 'Bob' 的城市信息
+bob_city = df.loc['Bob', 'City']
+print(bob_city)
+```
+>　輸出
+```
+London
+```
+
+
 * EX: 
 > 由 openpyxl 讀取資料，並轉化為 Data Frame 
 
