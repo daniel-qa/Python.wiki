@@ -57,7 +57,7 @@ import openpyxl
 import pandas as pd
 
 # 读取Excel文件
-workbook = openpyxl.load_workbook('your_file.xlsx')
+workbook = openpyxl.load_workbook('your_file.xlsx',data_only=True)
 sheet = workbook['Sheet1']
 
 # 选择数据范围（假设数据在A2:B6）
