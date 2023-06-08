@@ -7,6 +7,9 @@ https://waynestalk.com/python-pie-donut-sunburst-charts/
 
 ### 產生圓餅圖，及百分比
 
+* [由 openpyxl 讀取資料，再使用 Plotly Express 產生圓餅圖]()
+
+
 * EX1:
 ```
 import pandas as pd
@@ -43,3 +46,5 @@ fig.write_image("pie_chart.png")
 ```
 
 > 如果不想要中間中空，您可以將hole參數設置為0，或者完全刪除hole參數。
+
+
