@@ -1,5 +1,5 @@
 > 由 openpyxl 讀取資料，並轉化為 Data Frame 
-
+> data_only=True, 才會取得計算公式的值
 ```
 import openpyxl
 import pandas as pd
