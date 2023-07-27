@@ -50,7 +50,6 @@ def check_url(url):
 
 if __name__ == "__main__":
 
-
 	url_to_check = "https://www.google.com.tw"
 
 	try:
