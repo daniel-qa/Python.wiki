@@ -24,7 +24,7 @@ def check_url(url):
 
 
 if __name__ == "__main__":
-    url_to_check = "https://ies.aclass.com.tw/ies3"
+    url_to_check = "https://www.google.com.tw"
     check_url(url_to_check)
 
 ```
