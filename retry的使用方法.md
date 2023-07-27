@@ -8,7 +8,7 @@ retry 只是在出現錯誤時，幫你重試幾次，
 
 > 如果使用默認值，會重試直到成功
 
-* Redis 檢查
+* Redis 服務檢查 ( 有 Retry )
 
 ```
 import os,sys
