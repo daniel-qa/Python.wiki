@@ -8,13 +8,28 @@ retry 只是在出現錯誤時，幫你重試幾次，
 
 > 如果使用默認值，會重試直到成功
 
-
+* 偵測網頁服務，並可設定重試次數，和發送錯誤通知
 ```
 import requests
-import os,sys
+import os, sys
 import datetime
 import paramiko
-from retrying import retry  # 引入retry函式裝飾器
+from dingtalkchatbot.chatbot import DingtalkChatbot
+from retrying import retry
+
+def DingMsg(msg, flag=False):
+    #WebHook地址
+    webhook = 'https://oapi.dingtalk.com/robot/send?access_token=xxx'  # test
+    #webhook = 'https://oapi.dingtalk.com/robot/send?access_token=xxx'    # Official
+
+    # 初始化机器人小丁
+    xiaoding = DingtalkChatbot(webhook)
+
+    #Text消息@所有人
+    if flag:
+        xiaoding.send_text(msg, is_at_all=True)
+    else:
+        xiaoding.send_text(msg, is_at_all=False)
 
 @retry(stop_max_attempt_number=3, wait_fixed=2000)  # 設定重試3次，每次重試間隔2秒(單位:ms)
 def check_url(url):
@@ -22,15 +37,26 @@ def check_url(url):
         response = requests.get(url)
         if response.status_code == 200:
             print(f"The URL '{url}' is valid.")
+            return True  # 成功訪問，回傳 True
         else:
             print(f"The URL '{url}' returned a non-OK status code: {response.status_code}")
+            raise BaseException(f"The URL '{url}' returned a non-OK status code: {response.status_code}")
     except requests.RequestException as e:
         print(f"An error occurred while trying to access the URL '{url}': {e}")
-        raise  # 重新拋出異常，讓retry函式裝飾器進行重試
-
+        raise  # 重新拋出異常，讓 retry 函式裝飾器進行重試
+    except BaseException as be:
+        print(f"BaseException occurred: {be}")
+        raise  # 重新拋出異常，讓 retry 函式裝飾器進行重試
 
 if __name__ == "__main__":
-    url_to_check = "https://www.google.com.tw"
-    check_url(url_to_check)
+
+
+	url_to_check = "https://www.google.com.tw"
+
+	try:
+		success = check_url(url_to_check)		
+	except BaseException as e:
+		print(str(e))
+		DingMsg(str(e))
 
 ```
