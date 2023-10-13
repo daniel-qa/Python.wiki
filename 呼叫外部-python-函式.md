@@ -1,0 +1,37 @@
+
+## 在 Windows 環境下呼叫外部 python 函式
+
+* module2.py
+```
+import sys
+import os
+
+# 获取当前脚本的目录
+current_dir = os.path.dirname(__file__)
+
+# 构建相对路径来引入文件
+target_dir = os.path.abspath(os.path.join(current_dir, '..', 'folder1'))
+sys.path.append(target_dir)
+
+from module1 import my_function
+
+result = my_function()
+print(result)
+```
+
+
+* 目錄結構
+```
+project_folder/
+    folder1/
+        module1.py
+    folder2/
+        module2.py
+
+```
+
+* module1.py
+```
+def my_function():
+    return "Hello from module1!"
+```
