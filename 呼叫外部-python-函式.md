@@ -7,7 +7,7 @@ import sys
 import os
 
 # 获取当前脚本的目录
-current_dir = os.path.dirname(__file__)
+current_dir = os.path.dirname(os.path.abspath(__file__))
 
 # 构建相对路径来引入文件
 target_dir = os.path.abspath(os.path.join(current_dir, '..', 'folder1'))
