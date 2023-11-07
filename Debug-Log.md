@@ -1,6 +1,6 @@
 ## Debug Log
 
-* 使用logging模块进行更丰富的日志记录：
+* 使用 logging 模块进行更丰富的日志记录：
 
 ```
 import logging
