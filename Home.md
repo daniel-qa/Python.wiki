@@ -2,7 +2,7 @@
 
 ### [測試框架](https://github.com/daniel-qa/Python/wiki/%E6%B8%AC%E8%A9%A6%E6%A1%86%E6%9E%B6)
 
-> - [Debug Log]() 
+> - [Debug Log](https://github.com/daniel-qa/Python/wiki/Debug-Log) 
 
 ### [網路應用](https://github.com/daniel-qa/Python/wiki/%E7%B6%B2%E8%B7%AF%E6%87%89%E7%94%A8)
 
