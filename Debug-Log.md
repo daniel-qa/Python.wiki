@@ -1,5 +1,7 @@
 ## Debug Log
 
+* 使用logging模块进行更丰富的日志记录：
+
 ```
 import logging
 
@@ -13,6 +15,8 @@ logging.warning("这是一条警告信息")
 logging.error("这是一条错误信息")
 logging.critical("这是一条严重错误信息")
 ```
+
+* 结合使用调试和日志：
 
 ```
 import logging
