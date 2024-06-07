@@ -1,5 +1,10 @@
 # python 虛擬環境
 
+* 安裝套件
+```
+pip install virtualenv
+```
+
 ```
 python3 -m venv env
 env\Scripts\activate
