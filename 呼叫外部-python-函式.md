@@ -27,7 +27,7 @@ from module1 import my_function
 result = my_function()
 print(result)
 ```
-
+p.s 只是暫時加入sys.path 目錄
 
 * 目錄結構
 ```
