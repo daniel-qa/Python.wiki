@@ -1,3 +1,33 @@
+## 在同一層目錄
+
+* string_finder.py
+```
+def find_string_main(input_file, output_file):
+    content = read_file(input_file)
+    quoted_strings = find_single_quoted_strings(content)
+    string_counts = Counter(quoted_strings)
+    repeated_strings = [
+        string for string, count in string_counts.items()
+        if count == 2 and not are_traditional_and_simplified_same(string)
+    ]
+    write_output(repeated_strings, output_file)
+```
+
+```
+import string_finder
+
+def main():
+    input_file = "IES5 找到中文字串.txt"
+    output_file = "output.txt"
+    
+    # 調用 find_string_main 函數
+    string_finder.find_string_main(input_file, output_file)
+
+if __name__ == "__main__":
+    main()
+
+```
+
 
 ## 在 Windows 環境下呼叫外部 python 函式
 
