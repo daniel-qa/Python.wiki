@@ -1,6 +1,15 @@
 
 ## 在 Windows 環境下呼叫外部 python 函式
 
+呼叫 module.py 的 my_function
+
+```
+from module1 import my_function
+
+result = my_function()
+print(result)
+```
+
 * module2.py
 ```
 import sys
