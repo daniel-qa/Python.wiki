@@ -1,5 +1,7 @@
 ## 在同一層目錄
 
+> 檔名.函式()
+
 * string_finder.py
 ```
 def find_string_main(input_file, output_file):
