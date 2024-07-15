@@ -1,5 +1,6 @@
 # 用 Request 登入
 
+* 網頁登入
 ```
 import requests
 
@@ -29,3 +30,5 @@ except requests.exceptions.RequestException as e:
     print(f"發生錯誤: {e}")
 
 ```
+
+* 檢查簡體字
