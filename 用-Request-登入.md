@@ -1,6 +1,6 @@
 # 用 Request 登入
 
-* 網頁登入
+* 使用 Python 發送 POST 請求模擬登入步驟
 ```
 import requests
 
