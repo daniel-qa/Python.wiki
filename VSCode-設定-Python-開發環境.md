@@ -10,7 +10,7 @@
 
 * 打开你的 Python 项目或脚本文件（.py）。
 
-* 确保你的 VS Code 选择了正确的 Python 解释器：
+* 确保你的 VS Code **选择了正确的 Python 解释器**：
 
   * 按 Ctrl + Shift + P（macOS: Cmd + Shift + P）**打开命令面板**。
 
