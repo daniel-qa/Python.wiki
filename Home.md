@@ -1,4 +1,7 @@
 
+
+### [VSCode 設定 Python 開發環境](https://github.com/daniel-qa/Python/wiki/VSCode-%E8%A8%AD%E5%AE%9A-Python-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83)
+
 ### [鍵盤控制](https://github.com/daniel-qa/Python/wiki/%E9%8D%B5%E7%9B%A4%E6%8E%A7%E5%88%B6)
 
 
