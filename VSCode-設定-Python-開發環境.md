@@ -8,15 +8,15 @@
 
 ## 2. 配置 Debug 环境
 
-打开你的 Python 项目或脚本文件（.py）。
+* 打开你的 Python 项目或脚本文件（.py）。
 
-确保你的 VS Code 选择了正确的 Python 解释器：
+* 确保你的 VS Code 选择了正确的 Python 解释器：
 
-按 Ctrl + Shift + P（macOS: Cmd + Shift + P）打开命令面板。
+  * 按 Ctrl + Shift + P（macOS: Cmd + Shift + P）**打开命令面板**。
 
-输入 Python: Select Interpreter，然后选择你的 Python 版本（建议使用虚拟环境，如 venv 或 conda）。
+  * 输入 **Python: Select Interpreter**，然后选择你的 Python 版本（建议使用虚拟环境，如 venv 或 conda）。
 
-在 VS Code 左侧 运行和调试（Run and Debug）面板中，点击 创建 launch.json 文件，然后选择 Python，VS Code 会自动生成调试配置文件。
+* **在 VS Code 左侧 运行和调试（Run and Debug）面板中，点击 创建 launch.json 文件**，然后选择 Python，VS Code 会自动生成调试配置文件。
 
 ## 3. 设置断点
 
